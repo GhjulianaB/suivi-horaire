@@ -1,0 +1,19 @@
+{
+  "name": "suivi-horaire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Suivi des plages horaires fixes et des heures supplémentaires (application web personnelle).",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "firebase": "^10.14.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "esbuild": "^0.28.2"
+  }
+}
