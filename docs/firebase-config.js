@@ -7,10 +7,10 @@
 // Tant que ce fichier n'est pas rempli, l'application fonctionne en « mode local » :
 // aucune synchronisation, données conservées sur l'appareil seulement.
 window.FIREBASE_CONFIG = {
-  apiKey: "COLLER_ICI",
-  authDomain: "COLLER_ICI",
-  projectId: "COLLER_ICI",
-  storageBucket: "COLLER_ICI",
-  messagingSenderId: "COLLER_ICI",
-  appId: "COLLER_ICI"
+  apiKey: "AIzaSyDn8r3GsMLhTh8orgDNOIUxFyfTZI83_-I",
+  authDomain: "suivi-horaire-9077d.firebaseapp.com",
+  projectId: "suivi-horaire-9077d",
+  storageBucket: "suivi-horaire-9077d.firebasestorage.app",
+  messagingSenderId: "1069744694117",
+  appId: "1:1069744694117:web:322faef8e5ab4e7157778c"
 };
